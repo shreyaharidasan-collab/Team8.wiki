@@ -1,7 +1,7 @@
 Welcome to Team 8!
 
 Gap: 
-- Unhappiness with the mentorship experience and connection with manager leads to co-op students and new graduates disliking their experience at RBC --> attrition
+- Unhappiness with the mentorship experience and connection with manager causes co-op students and new graduates disliking their experience at RBC --> attrition
 - Additionally, information about co-op/new grad experience comes heavily from feedback surveys, midterm/final evaluations, and anecdotal information from hiring managers, which means that information is often fragmented and dissatisfaction is identified very late.
 
 Need:
@@ -12,7 +12,9 @@ Need:
 Solution: 
 - Team match (Google) for mentors
 - 2 stages for matching mentors:
-- Students match with mentors through matching questionnaires for both mentors and mentees
+1. Students match with mentors through matching questionnaires for both mentors and mentees (what role does the mentee want, characteristics of mentors, what the mentee wants to achieve in their career, what the mentor has to share, etc.)
+1a. Use LLMs to analyse the long-form responses from the matching questionnaire, represent role data using a heatmap
+2. Match each mentee to 3 possible mentors and they meet them for 10 minutes --> match system to finalise mentor-mentee match
 - This is a pilot method and can eventually be implemented to matching managers, depending on feedback from users and feasibility.
 
 - Get feedback from short, regular surveys
