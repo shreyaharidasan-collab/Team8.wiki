@@ -8,11 +8,21 @@ Gap:
 Need:
 - Find stronger matches for mentors and managers to improve early talent experience
 - A way for students to easily share their experience and have those metrics analysed and acted on
-- Students 
+- Students also need to be able to share anonymous (if they choose) feedback at any time, as well as a way to indicate if a follow up is required or if they just want to share information
  
 Solution: 
 - Team match (Google) for mentors
-- First, students match with mentors through matching questionnaires for both mentors and mentees
-
+- Students match with mentors through matching questionnaires for both mentors and mentees
 - This is a pilot method and can eventually be implemented to matching managers, depending on feedback from users and feasibility.
+
 - Get feedback from short, regular surveys
+- 4 sliders + wins and loses - outputs are analysed and organised in a dashboard that allows coordinators to 
+
+Phase 1: 
+- Piloting mentorship match for Summer 2027
+
+Phase 2:
+- Measure the success using KPIs and feedback
+
+Phase 3:
+- Expanding to matching managers
