@@ -1,8 +1,7 @@
 Welcome to Team 8!
 
 Gap: 
-- Unhappiness with the mentorship experience and connection with manager leads to co-op students and new graduates disliking their experience at RBC
-- This causes attrition
+- Unhappiness with the mentorship experience and connection with manager leads to co-op students and new graduates disliking their experience at RBC --> attrition
 - Additionally, information about co-op/new grad experience comes heavily from feedback surveys, midterm/final evaluations, and anecdotal information from hiring managers, which means that information is often fragmented and dissatisfaction is identified very late.
 
 Need:
@@ -31,3 +30,12 @@ Phase 2:
 
 Phase 3:
 - Expanding to matching managers
+
+Feasibility:
+- Small scope: Summer 2027 cohort
+- Mentorship already exists, we are making it more accessible, effective, and optimised
+- Tech: Standard tools within Microsoft, no new infrastructure --> cost efficient
+- Reversible (can go back to the current process)
+- Use existing data from midterm/final evaluations and surveys to establish a baseline
+
+Constraints:
