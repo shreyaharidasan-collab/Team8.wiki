@@ -5,17 +5,13 @@ Gap:
 - This causes attrition
 
 Need: 
-
 - Find better matches for mentors and managers
  
+Solution: 
+- Team match (Google) for mentors
+- First, students match with mentors through matching questionnaires for both mentors and mentees
 
- 
-
-Solution: Team match (Google) for mentors
-
-
-
-First match with mentors --> pilot method and get feedback from surveys 
+- pilot method and get feedback from surveys 
 
 
 Eventually implement to matching managers 
