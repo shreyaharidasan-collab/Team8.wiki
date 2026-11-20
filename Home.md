@@ -11,6 +11,7 @@ Need:
  
 Solution: 
 - Team match (Google) for mentors
+- 2 stages for matching mentors:
 - Students match with mentors through matching questionnaires for both mentors and mentees
 - This is a pilot method and can eventually be implemented to matching managers, depending on feedback from users and feasibility.
 
@@ -39,3 +40,6 @@ Feasibility:
 - Use existing data from midterm/final evaluations and surveys to establish a baseline
 
 Constraints:
+- Number of mentors available: Mentee cap, make the mentee application competitive, aim for mentors > mentees, 2 mentees: 1 mentor if necessary
+- Survey fatigue: Weekly and short
+- Constraint: Team matching process is time-intensive without a primary selection stage
