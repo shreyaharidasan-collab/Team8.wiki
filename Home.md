@@ -5,8 +5,10 @@ Gap:
 - This causes attrition
 - Additionally, information about co-op/new grad experience comes heavily from feedback surveys, midterm/final evaluations, and anecdotal information from hiring managers, which means that information is often fragmented and dissatisfaction is identified very late.
 
-Need: 
-- Find better matches for mentors and managers
+Need:
+- Find stronger matches for mentors and managers to improve early talent experience
+- A way for students to easily share their experience and have those metrics analysed and acted on
+- Students 
  
 Solution: 
 - Team match (Google) for mentors
