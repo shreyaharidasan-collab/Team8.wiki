@@ -1,4 +1,4 @@
-Welcome to the Team8 wiki!
+Welcome to Team 8!
 
 Gap: 
 - Unhappiness with the mentorship experience and connection with manager leads to co-op students and new graduates disliking their experience at RBC
@@ -11,9 +11,5 @@ Solution:
 - Team match (Google) for mentors
 - First, students match with mentors through matching questionnaires for both mentors and mentees
 
-- pilot method and get feedback from surveys 
-
-
-Eventually implement to matching managers 
-
-Use survey website to also get feedback on the matching  
+- This is a pilot method and can eventually be implemented to matching managers, depending on feedback from users and feasibility.
+- Get feedback from short, regular surveys
